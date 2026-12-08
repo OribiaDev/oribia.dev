@@ -1,4 +1,4 @@
-FROM nginx:1.31.5-alpine
+FROM nginx:1.31.10-alpine
 
 # Copy build to production folder on nginx
 COPY dist /usr/share/nginx/html
