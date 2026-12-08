@@ -25,7 +25,7 @@ const projects = () => {
                                     <div className="badge">MongoDB</div>
                                 </div>
                                 <div className="projectText">
-                                    A completely free Discord anonymous confession and emote bot. Originally built to fight paywalled competitors, Meii grew into a popular free alternative used by 12k+ servers.
+                                    A completely free Discord anonymous confession and emote bot. Originally built to fight paywalled competitors, Meii grew into a popular free alternative used by 14k+ servers.
                                 </div>
                             </div>
                             <div className="projectButtonContainer">
